@@ -1,0 +1,16 @@
+# Publish only reviewed presentation files.
+/*
+!/.gitignore
+!/README.md
+!/README.fr.md
+!/docs/
+/docs/*
+!/docs/architecture.md
+!/docs/data-engineering.md
+!/docs/technologies.md
+!/docs/results.md
+!/assets/
+/assets/*
+!/assets/banners/
+/assets/banners/*
+!/assets/banners/moroccodata.svg
